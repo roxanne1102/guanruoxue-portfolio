@@ -211,6 +211,19 @@ nav{background:#f4f5f7ee;border-bottom:1px solid #0000000f}
 .tiles a{display:flex;flex-direction:column;justify-content:space-between;min-height:76px;padding:10px;border-radius:16px;background:#fff;text-decoration:none;font-size:13px;font-weight:700;box-shadow:0 2px 8px #0000000a;transition:.2s}
 .tiles i{font-style:normal;font-weight:400;opacity:.5}.tiles a:hover,.tiles a:first-child{background:#2b2d33;color:#fff;translate:0 -2px}
 .hello{margin-top:auto;display:block;padding:14px;border-radius:18px;text-decoration:none;background:linear-gradient(135deg,#ffd9e6,#ffeec2 55%,#d8ecff)}.hello b,.hello span{display:block}.hello span{font-size:12px}
+
+/* 左侧个人简介 */
+.dash .about-card{padding:14px;border:1px solid #ffffff;border-radius:18px;background:#ffffffd9;box-shadow:0 8px 24px #2a2f4512;color:#2b2d33}
+.about-card h2{margin:0 0 10px;font-size:17px;letter-spacing:.03em}
+.about-card .about-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.about-card img{width:58px;height:76px;flex:none;object-fit:cover;object-position:center top;border-radius:9px}
+.about-card .about-head b{display:block;font-size:17px}.about-card .about-head small{display:block;font-size:11px;color:#6b7280}
+.about-card p{margin:0 0 10px;font-size:12px;line-height:1.6}
+.about-card ul{margin:0 0 10px;padding-left:17px;font-size:12px;line-height:1.55}
+.about-card li+li{margin-top:5px}
+.about-card .about-label{display:block;margin-bottom:5px;font-size:11px;font-weight:700;color:#83520b}
+.about-card .about-contact{padding-top:9px;border-top:1px solid #e7e7e7;font-size:11px;line-height:1.6}
+.about-card a,.hello .email-address{overflow-wrap:anywhere}
 .board-main{min-width:0;display:flex;flex-direction:column;gap:14px}
 .greet{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;padding:6px 4px 0}
 .dash h1{font-size:clamp(30px,3.6vw,46px);color:var(--ink);-webkit-text-stroke:0;filter:none;line-height:1.3;margin:0}.dash h1 *{color:inherit}.greet p{color:#6b7280;margin:0}
@@ -267,7 +280,7 @@ html{overflow-x:clip}
 <nav><div class="wrap"><a class="brand" href="#top">关若雪的作品集</a><a class="sec" href="#toc">目录</a><a class="sec" href="#contact">联系</a><button id="mode" type="button">显示待补充</button></div></nav>
 <main id="top">
 <div class="dash"><div class="floaty f1" data-depth="26"><b>全国二等奖</b><span>品牌策划 · 团队参赛</span></div><div class="floaty f2" data-depth="-20"><b>30 → 10 分钟</b><span>AI 辅助整理材料</span></div><div class="shell">
-<aside id="toc"><strong>GUAN RUOXUE</strong><nav class="tiles"><a href="#shanmu"><i>01</i>衫木实习</a><a href="#yingge"><i>02</i>英歌周边</a><a href="#lion"><i>03</i>醒目龙狮</a><a href="#posts"><i>04</i>赛事推文</a><a href="#gujian"><i>05</i>古建智寻</a><a href="#livis"><i>06</i>Livis</a></nav><a class="hello" href="#contact"><b>聊聊合作</b><span><span class="__cf_email__" data-cfemail="30020107060704030300087041411e535f5d">[email&#160;protected]</span></span></a></aside>
+<aside id="toc"><strong>GUAN RUOXUE</strong><nav class="tiles"><a href="#shanmu"><i>01</i>衫木实习</a><a href="#yingge"><i>02</i>英歌周边</a><a href="#lion"><i>03</i>醒目龙狮</a><a href="#posts"><i>04</i>赛事推文</a><a href="#gujian"><i>05</i>古建智寻</a><a href="#livis"><i>06</i>Livis</a></nav><section class="about-card" aria-labelledby="about-title"><h2 id="about-title">关于我</h2><div class="about-head"><img src="https://guanruoxue.com/assets/guan-ruoxue-portrait.jpg" alt="关若雪的照片" loading="lazy"><div><b>关若雪</b><small>GUAN RUOXUE</small></div></div><p>广东工业大学工商管理专业本科生，2029 年毕业。专注品牌策划、产品内容与市场研究。</p><span class="about-label">学习与荣誉</span><ul><li>专业成绩专业前 8%；校学生二等奖学金；大学英语四级已通过</li><li>商业精英挑战赛品牌策划全国二等奖</li><li>AI 外贸产品说明书创作赛道全国三等奖</li><li>计算机设计大赛国家一等奖；挑战杯校赛二等奖</li></ul><div class="about-contact">邮箱：<a href="mailto:2176743308@qq.com">2176743308@qq.com</a><br>电话：<a href="tel:15976949786">15976949786</a></div></section><a class="hello" href="mailto:2176743308@qq.com"><b>聊聊合作</b><span class="email-address">2176743308@qq.com</span></a></aside>
 <div class="board-main">
 <header class="greet"><div><h1>关若雪的个人作品集</h1><p>品牌策划 · 内容传播 · 周边创意</p></div><span class="pill">广东工业大学 · 工商管理本科</span></header>
 <div class="swiper fan"><div class="swiper-wrapper"><div class="swiper-slide"><article class="pcard" data-to="shanmu" style="--c:#dfe9ff"><header><b>衫木实习</b><i>01</i></header><figure class="slot " data-id="D1"><div class="frame"><div class="hint"><b>＋</b><span>封面图</span></div></div></figure><footer><span>内容与家长社群</span><a href="#shanmu">查看 ↗</a></footer></article></div><div class="swiper-slide"><article class="pcard" data-to="yingge" style="--c:#ffe3da"><header><b>英歌周边</b><i>02</i></header><figure class="slot " data-id="A1"><div class="frame"><div class="hint"><b>＋</b><span>封面图</span></div></div></figure><footer><span>贴纸与徽章</span><a href="#yingge">查看 ↗</a></footer></article></div><div class="swiper-slide"><article class="pcard" data-to="lion" style="--c:#fff0c2"><header><b>醒目龙狮</b><i>03</i></header><figure class="slot " data-id="B1"><div class="frame"><div class="hint"><b>＋</b><span>封面图</span></div></div></figure><footer><span>品牌策划与 IP</span><a href="#lion">查看 ↗</a></footer></article></div><div class="swiper-slide"><article class="pcard" data-to="posts" style="--c:#dcf3e6"><header><b>赛事推文</b><i>04</i></header><figure class="slot " data-id="C1"><div class="frame"><div class="hint"><b>＋</b><span>封面图</span></div></div></figure><footer><span>活动传播</span><a href="#posts">查看 ↗</a></footer></article></div><div class="swiper-slide"><article class="pcard" data-to="gujian" style="--c:#e9e2ff"><header><b>古建智寻</b><i>05</i></header><figure class="slot " data-id="E1"><div class="frame"><div class="hint"><b>＋</b><span>封面图</span></div></div></figure><footer><span>用户研究</span><a href="#gujian">查看 ↗</a></footer></article></div><div class="swiper-slide"><article class="pcard" data-to="livis" style="--c:#ffe1ee"><header><b>Livis</b><i>06</i></header><figure class="slot " data-id="F2"><div class="frame"><div class="hint"><b>＋</b><span>封面图</span></div></div></figure><footer><span>产品说明书</span><a href="#livis">查看 ↗</a></footer></article></div></div></div>
@@ -313,7 +326,7 @@ html{overflow-x:clip}
 <div class="links"><a class="btn" href="https://guanruoxue.com/livis-manual-zh.html" target="_blank" rel="noopener">中文说明书</a><a class="btn" href="https://guanruoxue.com/livis-manual-en.html" target="_blank" rel="noopener">英文说明书</a></div>
 </section></div>
 </main>
-<footer id="contact"><div class="wrap"><h2>期待和你聊聊</h2><p>邮箱：<a href="/cdn-cgi/l/email-protection#023033353435363131323a4273732c616d6f"><span class="__cf_email__" data-cfemail="576566606160636464676f1726267934383a">[email&#160;protected]</span></a></p><p>电话：<a href="tel:15976949786">15976949786</a></p><p><a href="https://guanruoxue.com/" target="_blank" rel="noopener">原个人作品集 guanruoxue.com</a></p></div></footer>
+<footer id="contact"><div class="wrap"><h2>期待和你聊聊</h2><p>邮箱：<a href="mailto:2176743308@qq.com">2176743308@qq.com</a></p><p>电话：<a href="tel:15976949786">15976949786</a></p><p><a href="https://guanruoxue.com/" target="_blank" rel="noopener">原个人作品集 guanruoxue.com</a></p></div></footer>
 <dialog id="view"><button type="button">关闭</button><img alt=""></dialog><div id="tools"><button type="button" id="tEdit">添加图片</button><button type="button" id="tSave" hidden>保存</button></div><input type="file" id="pick" accept="image/*" hidden><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>/**
  * Swiper 11.2.6
  * Most modern mobile touch slider and framework with hardware accelerated transitions
